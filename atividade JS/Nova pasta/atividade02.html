@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Boas-Vindas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+      background-color: #fff0f5;
+    }
+
+    h1 {
+      color: #e91e63;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      background-color: #e91e63;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #d81b60;
+    }
+  </style>
+</head>
+<body>
+  <h1>Bem-vindo!</h1>
+  <button onclick="boasVindas()">Clique aqui</button>
+
+  <script>
+    function boasVindas() {
+      let nome = prompt("Qual é o seu nome?");
+      if (nome) {
+        let idade = prompt(`Olá, ${nome}! Quantos anos você tem?`);
+        if (idade) {
+          alert(`Que maravilha! ${nome} tem ${idade} anos!`);
+        }
+      }
+    }
+  </script>
+</body>
+</html>
